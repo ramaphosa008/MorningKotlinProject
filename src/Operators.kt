@@ -43,7 +43,7 @@ fun main() {
     //Logical Operators - and(&&), or(||), not(!)
     println(100 < 200 && 50 ==25 )
     println(100 < 200 || 50 ==25 )
-    println( !(100 < 200 || 50 ==25)
+    println( !(100 < 200 || 50 ==25))
 
 
 }
